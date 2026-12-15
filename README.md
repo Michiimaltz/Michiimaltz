@@ -1,4 +1,4 @@
-# Haro
+## Haro
 
 Estudiante de Ingeniería Informática en la UCA (El Salvador).
 He sido instructora de programación y desarrolladora web freelance.
